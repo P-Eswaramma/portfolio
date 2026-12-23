@@ -1,1 +1,497 @@
-<!DOCTYPE html><html><head><title>My Portfolio</title></head><body><h1>Welcome!</h1><p>This is the about section.</p></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eswaramma Putaka | Software Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b14;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #131322;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #292943;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 10%;
+    background:
+        radial-gradient(circle at 80% 30%, #352064, transparent 35%),
+        #0b0b14;
+}
+
+.hero .intro {
+    color: #a78bfa;
+    font-size: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.role {
+    font-size: 30px;
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #ccccdd;
+    font-size: 18px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 25px;
+    border: 1px solid #8b5cf6;
+}
+
+.btn:hover {
+    background: #6d28d9;
+}
+
+.btn-outline {
+    background: transparent;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+h2 {
+    font-size: 34px;
+    color: #a78bfa;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #ccccdd;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #171727;
+    border: 1px solid #292943;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #ccccdd;
+}
+
+.card a {
+    color: #a78bfa;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.skill {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 7px;
+    background: #201b36;
+    color: #c4b5fd;
+    border: 1px solid #45316d;
+    border-radius: 8px;
+}
+
+#contact p {
+    color: #ccccdd;
+    margin-bottom: 12px;
+}
+
+#contact a {
+    color: #a78bfa;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #131322;
+    color: #999;
+    border-top: 1px solid #292943;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .role {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Eswaramma.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <p class="intro">Hello, I'm</p>
+
+    <h1>Eswaramma <span>Putaka</span></h1>
+
+    <h2 class="role" id="role">
+        Aspiring Software Developer
+    </h2>
+
+    <p>
+        B.Tech Computer Science and Artificial Intelligence
+        student at Madanapalle Institute of Technology and Science.
+        I am passionate about software development, AI, and building
+        useful applications with modern technologies.
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn">
+            Explore My Projects
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+            Contact Me
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a B.Tech student specializing in
+            Computer Science and Artificial Intelligence at
+            Madanapalle Institute of Technology and Science.
+        </p>
+
+        <p>
+            I am learning Java Full Stack Development and
+            developing my programming, problem-solving,
+            and application development skills.
+        </p>
+
+        <p>
+            I am interested in Software Development, Java Full Stack,
+            Artificial Intelligence, and Frontend Development.
+        </p>
+
+        <p>
+            My goal is to become a skilled Software Engineer
+            and contribute to innovative real-world projects.
+        </p>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Java, Python, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, React.js</p>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <p>Spring Boot, REST APIs</p>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <p>MySQL, SQL</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Technology</h3>
+            <p>Artificial Intelligence fundamentals, NLP exposure</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>AI Resume Analyzer & ATS Checker</h3>
+
+            <p>
+                A web application that analyzes PDF and DOCX resumes,
+                calculates ATS scores, matches job descriptions,
+                identifies missing skills, and provides suggestions.
+            </p>
+
+            <p>
+                <b>Technologies:</b>
+                React, Spring Boot, Java, MySQL
+            </p>
+
+            <a href="https://github.com/P-Eswaramma/AI-Resume-Analyzer"
+               target="_blank">
+                View Project →
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive website that showcases my education,
+                technical skills, projects, and certifications
+                for different software development roles.
+            </p>
+
+            <p>
+                <b>Technologies:</b>
+                HTML, CSS, JavaScript
+            </p>
+
+            <a href="https://github.com/P-Eswaramma/portfolio"
+               target="_blank">
+                View Source →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+    <h2>Certifications & Training</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>AWS Academy</h3>
+
+            <p>
+                AWS Academy Graduate - Cloud Foundations
+            </p>
+
+            <p>20 Hours Training</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Training</h3>
+
+            <p>
+                Saredufy Web Plus Academy
+            </p>
+
+            <p>UI/UX Design and Figma Training</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Let's connect and build something amazing!</p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/P-Eswaramma"
+           target="_blank">
+            P-Eswaramma
+        </a>
+    </p>
+
+    <p>
+        Project:
+        <a href="https://github.com/P-Eswaramma/AI-Resume-Analyzer"
+           target="_blank">
+            AI Resume Analyzer
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/"
+           target="_blank">
+            Add Your LinkedIn Profile
+        </a>
+    </p>
+
+    <p>
+        Email: Add your professional email here
+    </p>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Eswaramma Putaka | Personal Portfolio
+    </p>
+</footer>
+
+<script>
+
+const roles = [
+    "Aspiring Software Developer",
+    "Java Full Stack Developer",
+    "AI & Python Developer",
+    "Frontend Developer"
+];
+
+let index = 0;
+
+const roleElement = document.getElementById("role");
+
+setInterval(() => {
+
+    index = (index + 1) % roles.length;
+
+    roleElement.textContent = roles[index];
+
+}, 2500);
+
+</script>
+
+</body>
+</html>
+
